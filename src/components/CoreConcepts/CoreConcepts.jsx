@@ -1,17 +1,17 @@
 import CoreConcept from "../CoreConcept/CoreConcept";
+import Section from "../Section/Section";
 import { CORE_CONCEPTS } from "../../data";
 
 function CoreConcepts() {
-  <>
-    <section id="core-concepts">
-      <h2>Core Concepts</h2>
+ return (
+    <Section id="core-concepts" title="Core Concepts">
       <ul>
         {CORE_CONCEPTS.map((conceptItem) => (
           <CoreConcept key={conceptItem.title} {...conceptItem} />
         ))}
       </ul>
-    </section>
-  </>;
+    </Section>
+ );
 }
 
 export default CoreConcepts;
